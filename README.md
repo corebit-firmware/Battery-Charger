@@ -86,7 +86,6 @@ Details in [`docs/HARDWARE.md`](docs/HARDWARE.md).
 
 ## Results
 
-*Fill this in with your own measured data before publishing. Numbers make a portfolio credible.*
 
 | Metric | Result |
 |---|---|
