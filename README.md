@@ -91,7 +91,7 @@ Details in [`docs/HARDWARE.md`](docs/HARDWARE.md).
 |---|---|
 | Current regulation accuracy | ~ 0.1amp |
 | Voltage regulation accuracy | +-2V |
-| CC→CV handover overshoot | ~ 1-2 amps |
+| CC→CV handover overshoot | ~ 0.5-1 amps |
 | Control loop period | 8-10 ms |
 | Modbus response time | <1 sec |
 
