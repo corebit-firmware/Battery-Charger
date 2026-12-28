@@ -90,11 +90,11 @@ Details in [`docs/HARDWARE.md`](docs/HARDWARE.md).
 
 | Metric | Result |
 |---|---|
-| Current regulation accuracy | _TBD_ |
-| Voltage regulation accuracy | _TBD_ |
-| CC→CV handover overshoot | _TBD_ |
-| Control loop period | _TBD_ |
-| Modbus response time | _TBD_ |
+| Current regulation accuracy | ~ 0.1amp |
+| Voltage regulation accuracy | +-2V |
+| CC→CV handover overshoot | ~ 1-2 amps |
+| Control loop period | 8-10 ms |
+| Modbus response time | <1 sec |
 
 Add oscilloscope captures of the gate pulses and the charge curve under `images/`.
 
