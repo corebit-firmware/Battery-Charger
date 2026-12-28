@@ -98,10 +98,3 @@ Details in [`docs/HARDWARE.md`](docs/HARDWARE.md).
 
 Add oscilloscope captures of the gate pulses and the charge curve under `images/`.
 
-## Limitations
-
-See [`docs/CODE_REVIEW.md`](docs/CODE_REVIEW.md). This firmware is a learning and demonstration project.
-
-## License
-
-*Choose a license (for example MIT or Apache-2.0) and add a `LICENSE` file. ST HAL/CubeMX files keep their own license headers.*
