@@ -35,7 +35,7 @@ The charger stays off until a Modbus master writes `1` to register 40001.
 
 ## Fuse board
 
-USART2 receives a frame of status characters from a separate fuse-monitor board. `f_Fuse_Faults_check()` inspects specific character positions (battery output left/right, and others). If all fuses report healthy, the control loop is enabled. Fault branches also appear in the code with the shutdown actions disabled in this version (see [CODE_REVIEW.md](CODE_REVIEW.md)).
+USART2 receives a frame of status characters from a separate fuse-monitor board. `f_Fuse_Faults_check()` inspects specific character positions (battery output left/right, and others). If all fuses report healthy, the control loop is enabled. Fault branches also appear in the code with the shutdown actions disabled in this version.
 
 ## Limits and delays
 
