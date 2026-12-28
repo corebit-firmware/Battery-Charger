@@ -49,7 +49,6 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the execution model and d
 | [MODBUS_MAP.md](docs/MODBUS_MAP.md) | Register map, framing, exceptions, example frames |
 | [CALIBRATION_EEPROM.md](docs/CALIBRATION_EEPROM.md) | Calibration flow, EEPROM page layout, command table |
 | [SAFETY_FAULTS.md](docs/SAFETY_FAULTS.md) | Protection logic, trip timers, fault priority |
-| [PUBLISHING_CHECKLIST.md](docs/PUBLISHING_CHECKLIST.md) | Steps to take before making the repo public |
 
 ## Repository layout
 
@@ -85,15 +84,13 @@ Details in [`docs/HARDWARE.md`](docs/HARDWARE.md).
 
 ## Results
 
-*Fill this in with your own measured data before publishing. Numbers make a portfolio credible.*
-
 | Metric | Result |
 |---|---|
-| Current regulation accuracy | _TBD_ |
-| Voltage regulation accuracy | _TBD_ |
-| CC→CV handover overshoot | _TBD_ |
-| Control loop period | _TBD_ |
-| Modbus response time | _TBD_ |
+| Current regulation accuracy | ~ 0.1amp |
+| Voltage regulation accuracy | +-2V |
+| CC→CV handover overshoot | ~ 0.5-1 amps |
+| Control loop period | 8-10 ms |
+| Modbus response time | <1 sec |
 
 Add oscilloscope captures of the gate pulses and the charge curve under `images/`.
 
