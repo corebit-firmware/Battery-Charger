@@ -1,0 +1,26 @@
+# Build output
+Debug/
+Release/
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# IDE
+.metadata/
+.settings/
+.cproject
+.project
+*.launch
+.vscode/
+*.uvoptx
+*.uvguix.*
+RTE/
+
+# OS
+.DS_Store
+Thumbs.db
