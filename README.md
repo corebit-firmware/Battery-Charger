@@ -70,7 +70,7 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the execution model and d
 2. Build with the default Debug or Release configuration.
 3. Flash with ST-LINK.
 
-Toolchain: `arm-none-eabi-gcc`, STM32Cube HAL. *(Add your exact MCU part number and CubeIDE version here.)*
+Toolchain: `arm-none-eabi-gcc`, STM32Cube HAL. 
 
 ## Hardware
 
