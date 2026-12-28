@@ -49,7 +49,6 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the execution model and d
 | [MODBUS_MAP.md](docs/MODBUS_MAP.md) | Register map, framing, exceptions, example frames |
 | [CALIBRATION_EEPROM.md](docs/CALIBRATION_EEPROM.md) | Calibration flow, EEPROM page layout, command table |
 | [SAFETY_FAULTS.md](docs/SAFETY_FAULTS.md) | Protection logic, trip timers, fault priority |
-| [CODE_REVIEW.md](docs/CODE_REVIEW.md) | Known issues and improvement roadmap |
 | [PUBLISHING_CHECKLIST.md](docs/PUBLISHING_CHECKLIST.md) | Steps to take before making the repo public |
 
 ## Repository layout
@@ -98,10 +97,3 @@ Details in [`docs/HARDWARE.md`](docs/HARDWARE.md).
 
 Add oscilloscope captures of the gate pulses and the charge curve under `images/`.
 
-## Limitations
-
-See [`docs/CODE_REVIEW.md`](docs/CODE_REVIEW.md). This firmware is a learning and demonstration project.
-
-## License
-
-*Choose a license (for example MIT or Apache-2.0) and add a `LICENSE` file. ST HAL/CubeMX files keep their own license headers.*
