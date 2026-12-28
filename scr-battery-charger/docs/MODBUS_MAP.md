@@ -52,4 +52,3 @@ Register numbers below are shown as Modbus addresses (4xxxx) with the zero-based
 
 - The scaled values use `0.1` units, so a register reading of `1275` means `127.5`.
 - A tripped fault clears register 40001 to 0; the master must write 1 to restart. Check the fault flags first.
-- See [CODE_REVIEW.md](CODE_REVIEW.md) for planned framing improvements (inter-frame timeout, variable-length requests, multi-register write).
